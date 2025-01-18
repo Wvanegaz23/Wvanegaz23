@@ -1,5 +1,7 @@
 # Wvanegas23
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue)](https://co.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114?trk=profile-badge)
+
 ## Hi There ✌
 
 Welcome to my GitHub profile! I'm thrilled to have you here. 
@@ -30,11 +32,6 @@ I'm always open to connecting with fellow data enthusiasts and professionals. Fe
 
 - **Email**: [Wilmer Andrés Vanegas Cangrejo](mailto:andres.vanegas1085@gmail.com)
 - **LinkedIn**: [Wilmer Andrés Vanegas Cangrejo](https://www.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue)](https://co.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114?trk=profile-badge)
-[![LinkedIn](ruta/a/tu/imagen.png)](https://co.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114?trk=profile-badge)
-
-
 
 Thank you for visiting my GitHub profile! I look forward to collaborating and learning together.
 
