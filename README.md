@@ -31,6 +31,8 @@ I'm always open to connecting with fellow data enthusiasts and professionals. Fe
 - **Email**: [Wilmer Andrés Vanegas Cangrejo](mailto:andres.vanegas1085@gmail.com)
 - **LinkedIn**: [Wilmer Andrés Vanegas Cangrejo](https://www.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114/)
 
+<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+
 Thank you for visiting my GitHub profile! I look forward to collaborating and learning together.
 
 ---
