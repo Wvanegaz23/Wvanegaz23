@@ -30,8 +30,9 @@ When I'm not working with data, I enjoy:
 ### Get in Touch
 I'm always open to connecting with fellow data enthusiasts and professionals. Feel free to reach out to me through any of the following platforms:
 
-- **Email**: [Wilmer Andrés Vanegas Cangrejo](mailto:andres.vanegas1085@gmail.com)
-- **LinkedIn**: [Wilmer Andrés Vanegas Cangrejo](https://www.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114/)
+- **Email**: [W. Andrés Vanegas Cangrejo](mailto:andres.vanegas1085@gmail.com)
+- **LinkedIn**: [W. Andrés Vanegas Cangrejo](https://www.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114/)
+- **ORCID**: [ORCID W. Andrés Vanegas Cangrejo](https://orcid.org/0009-0000-1485-200X)
 
 Thank you for visiting my GitHub profile! I look forward to collaborating and learning together.
 
