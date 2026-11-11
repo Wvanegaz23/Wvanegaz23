@@ -1,6 +1,7 @@
 # W. Andrés. Vanegas C.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue)](https://co.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114?trk=profile-badge)
+[![Ollama](https://shields.io)](https://ollama.com)
 
 ## Hi There ✌
 
@@ -18,8 +19,16 @@ I'm Wilmer Andrés Vanegas Cangrejo, a data enthusiast based in Bogotá, Colombi
 - **Data Analysis**: Pandas, NumPy, Scikit-learn
 - **Data Visualization**: Matplotlib, Seaborn, Power BI
 - **Databases**: MySQL, PostgreSQL
-- **Machine Learning**: TensorFlow, Keras
+- **Machine Learning & LLMs**: TensorFlow, Keras, Ollama
 - **Version Control**: Git, GitHub
+
+### Featured Projects
+
+#### 💀 [Final Boss HR - Universal Technical Interviewer](https://ollama.com/final-boss-hr)
+An ultra-specialized AI agent deployed on Ollama, engineered to act as an uncompromising, high-difficulty technical recruiter across any industry and seniority level.
+- **Tech Stack:** Ollama, `gpt-oss:20b`, Custom `Modelfile`, HTML/JS (Local API Integration).
+- **Key Features:** Dynamic role adaptation, active socratic questioning, anti-hallucination parameters, and strict Markdown scoring feedback.
+- **Quick Run:** `ollama run --hidethinking W_vanegaz23/final-boss-hr`
 
 ### Personal Interests
 When I'm not working with data, I enjoy:
@@ -33,11 +42,10 @@ I'm always open to connecting with fellow data enthusiasts and professionals. Fe
 - **Email**: [W. Andrés Vanegas Cangrejo](mailto:andres.vanegas1085@gmail.com)
 - **LinkedIn**: [W. Andrés Vanegas Cangrejo](https://www.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114/)
 - **ORCID**: [ORCID W. Andrés Vanegas Cangrejo](https://orcid.org/0009-0000-1485-200X)
+- **Ollama**: [W_vanegaz23](https://ollama.com)
 
 Thank you for visiting my GitHub profile! I look forward to collaborating and learning together.
 
 ---
 
 *This README was created with ❤️ by [Wvanegas23](https://github.com/Wvanegas23).*
-
-
