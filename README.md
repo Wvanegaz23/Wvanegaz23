@@ -6,7 +6,9 @@
 
 ## Hi There ✌
 
-Welcome to my GitHub profile! I'm thrilled to have you here. 
+Welcome to my GitHub profile! 
+
+I'm thrilled to have you here. 
 
 ### About Me
 I'm Wilmer Andrés Vanegas Cangrejo, a data enthusiast based in Bogotá, Colombia. I hold a degree in Business Administration and a Master's degree in Data Analytics. I am passionate about the versatility of data and its potential to contribute to research across various fields. Here are a few things about me:
