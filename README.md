@@ -27,7 +27,7 @@ I'm Wilmer Andrés Vanegas Cangrejo, a data enthusiast based in Bogotá, Colombi
 
 ### Featured Projects
 
-#### 💀 [Final Boss HR - Universal Technical Interviewer](https://ollama.com/final-boss-hr)
+#### 💀 [Final Boss HR - Universal Technical Interviewer]([https://ollama.com/final-boss-hr](https://ollama.com/W_vanegaz23/final-boss-hr))
 An ultra-specialized AI agent deployed on Ollama, engineered to act as an uncompromising, high-difficulty technical recruiter across any industry and seniority level.
 - **Tech Stack:** Ollama, `gpt-oss:20b`, Custom `Modelfile`, HTML/JS (Local API Integration).
 - **Key Features:** Dynamic role adaptation, active socratic questioning, anti-hallucination parameters, and strict Markdown scoring feedback.
