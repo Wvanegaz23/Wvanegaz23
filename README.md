@@ -1,7 +1,7 @@
 # W. Andrés. Vanegas C.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue)](https://co.linkedin.com/in/wilmer-andres-vanegas-cangrejo-0b37b7114?trk=profile-badge)
-[![Ollama](https://shields.io)](https://ollama.com](https://ollama.com/W_vanegaz23))
+[![Ollama](https://img.shields.io/badge/LLM-Ollama-000000?logo=ollama&logoColor=white)](https://ollama.com/W_vanegaz23)
 
 
 ## Hi There ✌
@@ -26,6 +26,8 @@ I'm Wilmer Andrés Vanegas Cangrejo, a data enthusiast based in Bogotá, Colombi
 - **Version Control**: Git, GitHub
 
 ### Featured Projects
+
+[![Ollama](https://img.shields.io/badge/Models-Ollama-B1C8DA)](https://ollama.com/W_vanegaz23/final-boss-hr)
 
 *💀*: [Final Boss HR - Universal Technical Interviewer](https://ollama.com/W_vanegaz23/final-boss-hr)
 
